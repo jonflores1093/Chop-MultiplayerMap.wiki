@@ -4,18 +4,18 @@ This is a 2-4 multiplayer deathmatch map set in an abandoned Machine Factory.
 
 Check out these links to get in depth look in the map making process!
 
-[Theme]()
+[Theme](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Theme)
 
-[Map Sketch]()
+[Map Sketch](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Map-Sketch)
 
-[Finalized Map]()
+[Finalized Map](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Finalized-Map)
 
-[Textures]()
+[Textures](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Textures)
 
-[Metrics]()
+[Metrics](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Metrics)
 
-[Grey-boxing]()
+[Grey-Boxing](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Grey-Boxing)
 
-[Player Testing]()
+[Player Testing](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Player-Testing)
 
-[Final Level Design]()
+[Final Level Design](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Final-Level-Design)
