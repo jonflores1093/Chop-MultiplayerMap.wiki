@@ -8,14 +8,14 @@ Check out these links to get in depth look in the map making process!
 
 [Map Sketch](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Map-Sketch)
 
-[Finalized Map](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Finalized-Map)
+[Finalized Map](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Finalized-Map) *In Progress
 
 [Textures](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Textures)
 
-[Metrics](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Metrics)
+[Metrics](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Metrics) *In Progress
 
-[Grey-Boxing](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Grey-Boxing)
+[Grey-Boxing](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Grey-Boxing) *In Progress
 
-[Player Testing](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Player-Testing)
+[Player Testing](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Player-Testing) *In Progress
 
-[Final Level Design](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Final-Level-Design)
+[Final Level Design](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Final-Level-Design) *In Progress
