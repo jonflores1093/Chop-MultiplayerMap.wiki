@@ -1,7 +1,7 @@
 [Home Page](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki)
 
 # Greybox Map 
-This is the first iteration of Chop. I made a video explaining the parts of the map and why I chose the layout. You can check it out [here](youtube.com). The bottom images are snapshots of each room and an overheard view of the map.  
+This is the first iteration of Chop. I made a video explaining the parts of the map and why I chose the layout. [Check it out!](https://yt-embed.herokuapp.com/embed?v=F-Dre0wffTs). The bottom images are snapshots of each room and an overheard view of the map.  
 
 
 ## Top View
