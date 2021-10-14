@@ -12,7 +12,7 @@ Check out these links to get in depth look in the map making process!
 
 [Textures](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Textures)
 
-[Metrics](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Metrics) *In Progress
+[Metrics](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Metrics) 
 
 [Grey-Boxing](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Grey-Boxing) 
 
