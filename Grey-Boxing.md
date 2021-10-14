@@ -3,7 +3,7 @@
 # Greybox Map 
 This is the first iteration of Chop. I made a video explaining the parts of the map and why I chose the layout.
 
-[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=F-Dre0wffTs)](https://youtu.be/F-Dre0wffTs). 
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=F-Dre0wffTs)](https://youtu.be/F-Dre0wffTs) 
 
 The bottom images are snapshots of each room and an overheard view of the map.  
 
