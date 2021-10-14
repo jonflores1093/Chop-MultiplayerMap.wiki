@@ -14,7 +14,7 @@ Check out these links to get in depth look in the map making process!
 
 [Metrics](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Metrics) *In Progress
 
-[Grey-Boxing](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Grey-Boxing) *In Progress
+[Grey-Boxing](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Grey-Boxing) 
 
 [Player Testing](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Player-Testing) *In Progress
 
