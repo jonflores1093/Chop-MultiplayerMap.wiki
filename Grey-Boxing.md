@@ -1,5 +1,7 @@
 [Home Page](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki)
 
+[Greybox Iteration 2](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Grey-Boxing#greybox-iteration-2)
+
 # Greybox Map Iteration 1
 This is the first iteration of Chop. I made a video explaining the parts of the map and why I chose the layout.
 
