@@ -8,8 +8,6 @@ Check out these links to get in depth look in the map making process!
 
 [Map Sketch](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Map-Sketch)
 
-[Finalized Map](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Finalized-Map) *In Progress
-
 [Textures](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Textures)
 
 [Lighting](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Lighting)
