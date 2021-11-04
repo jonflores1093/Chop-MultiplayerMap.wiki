@@ -10,4 +10,6 @@ From the previous map iteration, I got some good feedback as to what I should im
 
 ![Easy Layout](https://user-images.githubusercontent.com/61673020/139310754-2c5d4a9a-e11d-429f-9997-630d0b2ad144.jpg)
 
+## Key Takeaways
+
 I decided that for my next iteration I would add a few more landmarks to the map to make each room more recognizable, remove the rocket launcher since it is too overpowered, make the portals more accessible and change the sizes of some of the half covers. 
