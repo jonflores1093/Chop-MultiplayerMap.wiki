@@ -22,4 +22,4 @@ Check out these links to get in depth look in the map making process!
 
 [Player Testing 3](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Player-Testing-3)
 
-[Final Level Design](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Final-Level-Design) *In Progress
+[Final Level Design](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki/Final-Level-Design) 
