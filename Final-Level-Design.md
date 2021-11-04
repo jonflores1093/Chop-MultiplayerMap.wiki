@@ -4,7 +4,7 @@
 
 In this video, I go through the map in detail also point out some design decisions I made for this map.
 
-[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=F-Dre0wffTs)](https://youtu.be/F-Dre0wffTs)
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=aEGa3lJhEn8)](https://youtu.be/aEGa3lJhEn8)
 
 ## Map Layout
 
