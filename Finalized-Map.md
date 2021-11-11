@@ -1,1 +1,0 @@
-[Home Page](https://github.com/jonflores1093/Chop-MultiplayerMap/wiki)
